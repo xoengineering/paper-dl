@@ -1,48 +1,9 @@
 GIT
-  remote: https://github.com/xoengineering/arxiv-dl.git
-  revision: 92e48b15cc819ff6f25968d061acf8fd566d3ae2
-  specs:
-    arxiv-dl (0.3.2)
-      dl-core (~> 0.2)
-      feedjira (~> 4.0)
-      nokogiri (~> 1.19)
-
-GIT
-  remote: https://github.com/xoengineering/dl-core.git
-  revision: 037063276fff398028db21db6c920c2922e7c4d1
-  specs:
-    dl-core (0.3.0)
-      http (~> 6.0)
-      ostruct (~> 0.6)
-      stringex (~> 2.8)
-
-GIT
-  remote: https://github.com/xoengineering/hal-dl.git
-  revision: 228109e6c2d1222f5e66f484748cac4b89d77de7
-  specs:
-    hal-dl (0.1.0)
-      dl-core (~> 0.2)
-
-GIT
-  remote: https://github.com/xoengineering/ntrs-dl.git
-  revision: c6256b192ce1f77a3759f75a9b1ed6909c7d8519
-  specs:
-    ntrs-dl (0.1.0)
-      dl-core (~> 0.2)
-
-GIT
   remote: https://github.com/xoengineering/osf-dl.git
   revision: 666f1edd0d2855efafef0ba24144e19135892450
   specs:
     osf-dl (0.1.0)
       dl-core (~> 0.3)
-
-GIT
-  remote: https://github.com/xoengineering/zenodo-dl.git
-  revision: 9c9a2483ed6af9e0a5c9567a0d0eeeed62768918
-  specs:
-    zenodo-dl (0.1.0)
-      dl-core (~> 0.2)
 
 PATH
   remote: .
@@ -61,6 +22,10 @@ GEM
   specs:
     addressable (2.10.0)
       public_suffix (>= 2.0.2, < 8.0)
+    arxiv-dl (0.3.2)
+      dl-core (~> 0.2)
+      feedjira (~> 4.0)
+      nokogiri (~> 1.19)
     ast (2.4.3)
     bigdecimal (4.1.3)
     crack (1.0.1)
@@ -68,12 +33,18 @@ GEM
       rexml
     crass (1.0.9)
     diff-lcs (1.6.2)
+    dl-core (0.3.0)
+      http (~> 6.0)
+      ostruct (~> 0.6)
+      stringex (~> 2.8)
     domain_name (0.7.20261117)
     erb (6.0.7)
     feedjira (4.0.4)
       logger (>= 1.0, < 2)
       loofah (>= 2.3.1, < 3)
       sax-machine (>= 1.0, < 2)
+    hal-dl (0.1.0)
+      dl-core (~> 0.2)
     hashdiff (1.3.0)
     http (6.0.4)
       http-cookie (~> 1.0)
@@ -87,8 +58,8 @@ GEM
       rdoc (>= 4.0.0)
       reline (>= 0.4.2)
     json (3.2.0)
-    jstor-dl (0.1.1)
-      dl-core (~> 0.1)
+    jstor-dl (0.1.2)
+      dl-core (~> 0.2)
     language_server-protocol (3.17.0.6)
     lint_roller (1.1.0)
     llhttp (0.6.2)
@@ -104,6 +75,8 @@ GEM
       racc (~> 1.4)
     nokogiri (1.19.7-x86_64-linux-gnu)
       racc (~> 1.4)
+    ntrs-dl (0.1.0)
+      dl-core (~> 0.2)
     ostruct (0.6.3)
     parallel (2.3.0)
     parser (3.3.14.0)
@@ -182,6 +155,8 @@ GEM
       addressable (>= 2.8.0)
       crack (>= 0.4.6)
       hashdiff (>= 0.4.0, < 2.0.0)
+    zenodo-dl (0.1.0)
+      dl-core (~> 0.2)
 
 PLATFORMS
   arm64-darwin-23
@@ -189,11 +164,7 @@ PLATFORMS
   x86_64-linux
 
 DEPENDENCIES
-  arxiv-dl!
-  dl-core!
-  hal-dl!
   irb
-  ntrs-dl!
   osf-dl!
   paper-dl!
   rake
@@ -203,29 +174,28 @@ DEPENDENCIES
   rubocop-rake
   rubocop-rspec
   webmock
-  zenodo-dl!
 
 CHECKSUMS
   addressable (2.10.0) sha256=5e13b9c001adf01dd65ad6e0d2a91d2bc07885c0ff2b83f48cbcd95e08d9de62
-  arxiv-dl (0.3.2)
+  arxiv-dl (0.3.2) sha256=41e3836204ca036407b53adc15270006f02f7d3cbbc52ef66ec94ac439855a1b
   ast (2.4.3) sha256=954615157c1d6a382bc27d690d973195e79db7f55e9765ac7c481c60bdb4d383
   bigdecimal (4.1.3) sha256=61ebe1e5e559bdc3cc6f2c0ee7f427321fc838f59611c294356eb04d6e21cf66
   bundler (4.1.1) sha256=7a76aebebc2e476cbc1e11314200d7fe83c7398d6930f1d048e4d3dd2d0e93e3
   crack (1.0.1) sha256=ff4a10390cd31d66440b7524eb1841874db86201d5b70032028553130b6d4c7e
   crass (1.0.9) sha256=5d39d4246b0b2d42abf3af08dde783c0d1015d3e7dbec0e764bbf0c61baa215c
   diff-lcs (1.6.2) sha256=9ae0d2cba7d4df3075fe8cd8602a8604993efc0dfa934cff568969efb1909962
-  dl-core (0.3.0)
+  dl-core (0.3.0) sha256=eb8f9442107d24a008ed795754571db9de52970cd36932ba036b2c8bf18c1256
   domain_name (0.7.20261117) sha256=13f6a6cc6190892a75041b606d90bfb358ecbd869c1099fdd57b83b11d79269e
   erb (6.0.7) sha256=c5ca6dc25b0ef974a44dc8f59fe847577122483b1968a38dec305c60bf91ee92
   feedjira (4.0.4) sha256=d347dd3628ec5450e2fedb2b3ad2487f01359c939f58ad5bae2f7272ea23e27d
-  hal-dl (0.1.0)
+  hal-dl (0.1.0) sha256=a903bed6531054f261a6167061837839256d5f0e5d2ee485d4477d2579c33979
   hashdiff (1.3.0) sha256=0b6724b8f3fef3961acc09489b175698ce0b7fd22c9cc5aa559d280cc6b65649
   http (6.0.4) sha256=3768f902489ea8309424f1881c668af8d3ca73675648a755dfe2cb0030d42d26
   http-cookie (1.1.6) sha256=ba4b82be64de61dc281243dac70e3c382c45142f20268ed9276a3670c93feaa9
   io-console (0.9.5) sha256=83dd9bbf4c4680416629245b39cd4212eb5f4d9a4ea91804870c1f6b846414d5
   irb (1.19.0) sha256=55ee56acbdd6c9fe06a2e6909f46a24e5c41f45f16906bab04e8049cf46f1d27
   json (3.2.0) sha256=4a4e222a9ee6ffb296ab3171b6b39d85fec83afc4e7b57eee17edf68c74aec87
-  jstor-dl (0.1.1) sha256=04eeba1ffe68b9e813d080109d2f90b928e1cb9a49e0224346ca8f8d36c024b6
+  jstor-dl (0.1.2) sha256=324863a0b154c97b69f18e06a3f56dcf60f5530c84c51b359f755d4d4e6a48b8
   language_server-protocol (3.17.0.6) sha256=5ef2c0c138f8267e1bc631d3328347d354f96724b0af22f2c79516120443b7f0
   lint_roller (1.1.0) sha256=2c0c845b632a7d172cb849cc90c1bce937a28c5c8ccccb50dfd46a485003cc87
   llhttp (0.6.2) sha256=3c3c59aafb1e1594ab2f45293478f697458f5a91eb0f0db4b27f61a064024982
@@ -235,7 +205,7 @@ CHECKSUMS
   nokogiri (1.19.7) sha256=abe94507c54cb18f872777b16bdca4aad32b1abdc4c52fe843f1c80fbdf992b8
   nokogiri (1.19.7-arm64-darwin) sha256=f27d7f25f4873fbc3aa35a2cc2fb680c98555fec1925348da439d0869d541142
   nokogiri (1.19.7-x86_64-linux-gnu) sha256=25865ccb462f714e712fdf8906fde07849cb6704a808e3d629d75baa5af5dd3b
-  ntrs-dl (0.1.0)
+  ntrs-dl (0.1.0) sha256=b0a2ec2628078f7bfc651f83fff6f010f790b5f79f9877965f04616d1ba27f10
   osf-dl (0.1.0)
   ostruct (0.6.3) sha256=95a2ed4a4bd1d190784e666b47b2d3f078e4a9efda2fccf18f84ddc6538ed912
   paper-dl (0.1.0)
@@ -272,7 +242,7 @@ CHECKSUMS
   unicode-display_width (3.3.0) sha256=4b7aa66a4b11db50f6f7e98411215cd0dd10eaecb665d36eec5bcacb3fa0b613
   unicode-emoji (4.3.0) sha256=11c02fa73290378c066bb0562cd4c87d8e1b706fbbe0059ca12746a4244de8ce
   webmock (4.0.0) sha256=134b1aec44c1b37e5835ce17baf1eb34179d40b870e82c0bb14895a418ae6e7a
-  zenodo-dl (0.1.0)
+  zenodo-dl (0.1.0) sha256=be5c12b591fae66980bd819c12e244eeeb0bfdd5b4cba1eef26e50939d6c91c5
 
 BUNDLED WITH
   4.1.1
